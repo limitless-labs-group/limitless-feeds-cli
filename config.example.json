@@ -1,0 +1,10 @@
+{
+  "api_url": "https://api.limitless.exchange",
+  "timeout": 15,
+  "api_key": "<optional-limitless-api-key>",
+  "chainlink_ds": {
+    "client_id": "<client-id>",
+    "client_secret": "<client-secret>",
+    "api_key": "<api-key>"
+  }
+}

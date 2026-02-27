@@ -1,0 +1,8 @@
+/target
+**/*.rs.bk
+
+# Local config/secrets
+config.local.json
+.env
+
+.cursor

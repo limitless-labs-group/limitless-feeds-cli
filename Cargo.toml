@@ -1,0 +1,29 @@
+[package]
+name = "limitless-feeds-cli"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75.0"
+description = "CLI for Limitless feed-resolved market mapping, health checks, and feed streams"
+license = "MIT"
+keywords = ["limitless", "feeds", "oracles", "cli"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "limitless-feeds"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive", "env"] }
+dirs = "4"
+reqwest = { version = "0.11", features = ["blocking", "json", "rustls-tls"], default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

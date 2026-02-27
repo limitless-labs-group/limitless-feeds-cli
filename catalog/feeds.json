@@ -1,0 +1,1276 @@
+{
+  "version": "1",
+  "feeds": [
+    {
+      "provider": "binance",
+      "feed_id": "BNBUSDT",
+      "symbol": "BNB/USD",
+      "decimals": 3,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "BNBUSD"
+      ],
+      "binance_symbol": "BNBUSDT"
+    },
+    {
+      "provider": "binance",
+      "feed_id": "BTCUSDT",
+      "symbol": "BTC/USD",
+      "decimals": 2,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "BTCUSD",
+        "XBTUSD"
+      ],
+      "binance_symbol": "BTCUSDT"
+    },
+    {
+      "provider": "binance",
+      "feed_id": "ETHUSDT",
+      "symbol": "ETH/USD",
+      "decimals": 2,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "ETHUSD"
+      ],
+      "binance_symbol": "ETHUSDT"
+    },
+    {
+      "provider": "binance",
+      "feed_id": "SOLUSDT",
+      "symbol": "SOL/USD",
+      "decimals": 3,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "SOLUSD"
+      ],
+      "binance_symbol": "SOLUSDT"
+    },
+    {
+      "provider": "binance",
+      "feed_id": "XRPUSDT",
+      "symbol": "XRP/USD",
+      "decimals": 4,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "XRPUSD"
+      ],
+      "binance_symbol": "XRPUSDT"
+    },
+    {
+      "provider": "chainlink_ds",
+      "feed_id": "0x00037da06d56d083fe599397a4769a042d63aa73dc4ef57709d31e9971a5b439",
+      "symbol": "BTC/USD",
+      "decimals": 18,
+      "expected_update_ms": 300000,
+      "aliases": [
+        "BTC",
+        "BTC/USD",
+        "BTCUSD",
+        "CRYPTO.BTC/USD"
+      ]
+    },
+    {
+      "provider": "chainlink_ds",
+      "feed_id": "0x00032057c7f224d0266b4311a81cdc3e38145e36442713350d3300fb12e85c99",
+      "symbol": "DOGE/USD",
+      "decimals": 18,
+      "expected_update_ms": 300000,
+      "aliases": [
+        "CRYPTO.DOGE/USD",
+        "DOGE",
+        "DOGE/USD",
+        "DOGEUSD"
+      ]
+    },
+    {
+      "provider": "chainlink_ds",
+      "feed_id": "0x00038c2628907d2c35b5dcc7a7d2ad143580261b1b56dcb535828d8e32ee58c6",
+      "symbol": "ETH/USD",
+      "decimals": 18,
+      "expected_update_ms": 300000,
+      "aliases": [
+        "CRYPTO.ETH/USD",
+        "ETH",
+        "ETH/USD",
+        "ETHUSD"
+      ]
+    },
+    {
+      "provider": "chainlink_ds",
+      "feed_id": "0x0003d338ea2ac3be9e026033b1aa601673c37bab5e13851c59966f9f820754d6",
+      "symbol": "SOL/USD",
+      "decimals": 18,
+      "expected_update_ms": 300000,
+      "aliases": [
+        "CRYPTO.SOL/USD",
+        "SOL",
+        "SOL/USD",
+        "SOLUSD"
+      ]
+    },
+    {
+      "provider": "chainlink_ds",
+      "feed_id": "0x00035e3ddda6345c3c8ce45639d4449451f1d5828d7a70845e446f04905937cd",
+      "symbol": "XRP/USD",
+      "decimals": 18,
+      "expected_update_ms": 300000,
+      "aliases": [
+        "CRYPTO.XRP/USD",
+        "XRP",
+        "XRP/USD",
+        "XRPUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xfa9e8d4591613476ad0961732475dc08969d248faca270cc6c47efe009ea3070",
+      "symbol": "0G/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "0G",
+        "0G/USD",
+        "0GFERFGERG",
+        "0GUSD",
+        "CRYPTO.0G/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x49f6b65cb1de6b10eaf75e7c03ca029c306d0357e91b5311b175084a5ad55688",
+      "symbol": "AAPL/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "AAPL",
+        "AAPL/USD",
+        "AAPLUSD",
+        "EQUITY.US.AAPL/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x2b9ab1e972a281585084148ba1389800799bd4be63b957507db1349314e47445",
+      "symbol": "AAVE/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "AAVE",
+        "AAVE/USD",
+        "AAVEUSD",
+        "CRYPTO.AAVE/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x2a01deaec9e51a579277b34b122399984d0bbf57e2458a7e42fecd2829867a0d",
+      "symbol": "ADA/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "ADA",
+        "ADA/USD",
+        "ADAUSD",
+        "CRYPTO.ADA/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x9db37f4d5654aad3e37e2e14ffd8d53265fb3026d1d8f91146539eebaa2ef45f",
+      "symbol": "AERO/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "AERO",
+        "AERO/USD",
+        "AEROUSD",
+        "CRYPTO.AERO/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xfa17ceaf30d19ba51112fdcc750cc83454776f47fb0112e4af07f15f4bb1ebc0",
+      "symbol": "ALGO/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "ALGO",
+        "ALGO/USD",
+        "ALGOUSD",
+        "CRYPTO.ALGO/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x5b1703d7eb9dc8662a61556a2ca2f9861747c3fc803e01ba5a8ce35cb50a13a1",
+      "symbol": "AMC/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "AMC",
+        "AMC/USD",
+        "AMCUSD",
+        "EQUITY.US.AMC/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xb5d0e0fa58a1f8b81498ae670ce93c872d14434b72c364885d4fa1b257cbb07a",
+      "symbol": "AMZN/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "AMZN",
+        "AMZN/USD",
+        "AMZNUSD",
+        "EQUITY.US.AMZN/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x15add95022ae13563a11992e727c91bdb6b55bc183d9d747436c80a483d8c864",
+      "symbol": "APE/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "APE",
+        "APE/USD",
+        "APEUSD",
+        "CRYPTO.APE/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x03ae4db29ed4ae33d323568895aa00337e658e348b37509f5372ae51f0af00d5",
+      "symbol": "APT/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "APT",
+        "APT/USD",
+        "APTUSD",
+        "CRYPTO.APT/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xb00b60f88b03a6a625a8d1c048c3f66653edf217439983d037e7222c4e612819",
+      "symbol": "ATOM/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "ATOM",
+        "ATOM/USD",
+        "ATOMUSD",
+        "CRYPTO.ATOM/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x93da3352f9f1d105fdfe4971cfa80e9dd777bfc5d0f683ebb6e1294b92137bb7",
+      "symbol": "AVAX/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "AVAX",
+        "AVAX/USD",
+        "AVAXUSD",
+        "CRYPTO.AVAX/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x3dd2b63686a450ec7290df3a1e0b583c0481f651351edfa7636f39aed55cf8a3",
+      "symbol": "BCH/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "BCH",
+        "BCH/USD",
+        "BCHUSD",
+        "CRYPTO.BCH/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x2f95862b045670cd22bee3114c39763a4a08beeb663b145d283c31d7d1101c4f",
+      "symbol": "BNB/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "BNB",
+        "BNB/USD",
+        "BNBUSD",
+        "CRYPTO.BNB/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43",
+      "symbol": "BTC/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "BTC",
+        "BTC/USD",
+        "BTCUSD",
+        "CRYPTO.BTC/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x566241bb0d53283a8a1765b759341490dbf69e7fa7653c4b5f86aabf37567595",
+      "symbol": "CBOE/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CBOE",
+        "CBOE/USD",
+        "CBOEUSD",
+        "EQUITY.US.CBOE/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xfee33f2a978bf32dd6b662b65ba8083c6773b494f8401194ec1870c640860245",
+      "symbol": "COIN/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "COIN",
+        "COIN/USD",
+        "COINUSD",
+        "EQUITY.US.COIN/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xb0948a5e5313200c632b51bb5ca32f6de0d36e9950a942d19751e833f70dabfd",
+      "symbol": "DAI/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.DAI/USD",
+        "DAI",
+        "DAI/USD",
+        "DAIUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x57cff3a9a4d4c87b595a2d1bd1bac0240400a84677366d632ab838bbbe56f763",
+      "symbol": "DIA/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "DIA",
+        "DIA/USD",
+        "DIAUSD",
+        "EQUITY.US.DIA/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xdcef50dd0a4cd2dcc17e45df1676dcb336a11a61c69df7a0299b0150c672d25c",
+      "symbol": "DOGE/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.DOGE/USD",
+        "DOGE",
+        "DOGE/USD",
+        "DOGEUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xca3eed9b267293f6595901c734c7525ce8ef49adafe8284606ceb307afa2ca5b",
+      "symbol": "DOT/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.DOT/USD",
+        "DOT",
+        "DOT/USD",
+        "DOTUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xc65db025687356496e8653d0d6608eec64ce2d96e2e28c530e574f0e4f712380",
+      "symbol": "EIGEN/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.EIGEN/USD",
+        "EIGEN",
+        "EIGEN/USD",
+        "EIGENUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xb98ab6023650bd2edc026b983fb7c2f8fa1020286f1ba6ecf3f4322cd83b72a6",
+      "symbol": "ENS/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.ENS/USD",
+        "ENS",
+        "ENS/USD",
+        "ENSUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xad81a87631f8ab7f09897d7001e46e206afa727c419d93f31591a8edefdf37cb",
+      "symbol": "EQT/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQT",
+        "EQT/USD",
+        "EQTUSD",
+        "EQUITY.US.EQT/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xff61491a931112ddf1bd8147cd1b641375f79f5825126d665480874634fd0ace",
+      "symbol": "ETH/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.ETH/USD",
+        "ETH",
+        "ETH/USD",
+        "ETHUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xa995d00bb36a63cef7fd2c287dc105fc8f3d93779f062f09551b0af3e81ec30b",
+      "symbol": "EUR/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EUR/USD",
+        "EURUSD",
+        "FX.EUR/USD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x84c2dde9633d93d1bcad84e7dc41c9d56578b7ec52fabedc1f335d673df0a7c1",
+      "symbol": "GBP/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "FX.GBP/USD",
+        "GBP/USD",
+        "GBPUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xe1d3115c6e7ac649faca875b3102f1000ab5e06b03f6903e0d699f0f5315ba86",
+      "symbol": "GE/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.GE/USD",
+        "GE",
+        "GE/USD",
+        "GEUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x6f9cd89ef1b7fd39f667101a91ad578b6c6ace4579d5f7f285a4b06aa4504be6",
+      "symbol": "GME/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.GME/USD",
+        "GME",
+        "GME/USD",
+        "GMEUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xe65ff435be42630439c96396653a342829e877e2aafaeaf1a10d0ee5fd2cf3f2",
+      "symbol": "GOOG/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.GOOG/USD",
+        "GOOG",
+        "GOOG/USD",
+        "GOOGUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x3728e591097635310e6341af53db8b7ee42da9b3a8d918f9463ce9cca886dfbd",
+      "symbol": "HBAR/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.HBAR/USD",
+        "HBAR",
+        "HBAR/USD",
+        "HBARUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x4279e31cc369bbcc2faf022b382b080e32a8e689ff20fbc530d2a603eb6cd98b",
+      "symbol": "HYPE/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.HYPE/USD",
+        "HYPE",
+        "HYPE/USD",
+        "HYPEUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xc9907d786c5821547777780a1e4f89484f3417cb14dd244f2b0a34ea7a554d67",
+      "symbol": "ICP/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.ICP/USD",
+        "ICP",
+        "ICP/USD",
+        "ICPUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x7a5bc1d2b56ad029048cd63964b3ad2776eadf812edc1a43a31406cb54bff592",
+      "symbol": "INJ/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.INJ/USD",
+        "INJ",
+        "INJ/USD",
+        "INJUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xc1751e085ee292b8b3b9dd122a135614485a201c35dfc653553f0e28c1baf3ff",
+      "symbol": "INTC/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.INTC/USD",
+        "INTC",
+        "INTC/USD",
+        "INTCUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x79f7f0b79a6b7fdc0d7d9e8b6337fd709b8eea9dc6f57b6174c84816cae88bfd",
+      "symbol": "ITA/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.ITA/USD",
+        "ITA",
+        "ITA/USD",
+        "ITAUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x0a0408d619e9380abad35060f9192039ed5042fa6f82301d0e48bb52be830996",
+      "symbol": "JUP/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.JUP/USD",
+        "JUP",
+        "JUP/USD",
+        "JUPUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x452d40e01473f95aa9930911b4392197b3551b37ac92a049e87487b654b4ebbe",
+      "symbol": "KAIA/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.KAIA/USD",
+        "KAIA",
+        "KAIA/USD",
+        "KAIAUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x7302dee641a08507c297a7b0c8b3efa74a48a3baa6c040acab1e5209692b7e59",
+      "symbol": "KAITO/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.KAITO/USD",
+        "KAITO",
+        "KAITO/USD",
+        "KAITOUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xc63e2a7f37a04e5e614c07238bedb25dcc38927fba8fe890597a593c0b2fa4ad",
+      "symbol": "LDO/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.LDO/USD",
+        "LDO",
+        "LDO/USD",
+        "LDOUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x19e4e2b451406cf99311bb5127b12a948db17f30b69c323c8657d71119a58619",
+      "symbol": "LEO/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.LEO/USD",
+        "LEO",
+        "LEO/USD",
+        "LEOUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x8ac0c70fff57e9aefdf5edf44b51d62c2d433653cbb2cf5cc06bb115af04d221",
+      "symbol": "LINK/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.LINK/USD",
+        "LINK",
+        "LINK/USD",
+        "LINKUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x880d96a272d5ccbb3cd6f6aacb881a996cb4976b3f252b58c595cd2a418b6ea9",
+      "symbol": "LMT/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.LMT/USD",
+        "LMT",
+        "LMT/USD",
+        "LMTUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x6e3f3fa8253588df9326580180233eb791e03b443a3ba7a1d892e73874e19a54",
+      "symbol": "LTC/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.LTC/USD",
+        "LTC",
+        "LTC/USD",
+        "LTCUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x78a3e3b8e676a8f73c439f5d749737034b139bbbe899ba5775216fba596607fe",
+      "symbol": "META/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.META/USD",
+        "META",
+        "META/USD",
+        "METAUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x4e3037c822d852d79af3ac80e35eb420ee3b870dca49f9344a38ef4773fb0585",
+      "symbol": "MNT/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.MNT/USD",
+        "MNT",
+        "MNT/USD",
+        "MNTUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x31491744e2dbf6df7fcf4ac0820d18a609b49076d45066d3568424e62f686cd1",
+      "symbol": "MON/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.MON/USD",
+        "MON",
+        "MON/USD",
+        "MONUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xd0ca23c1cc005e004ccf1db5bf76aeb6a49218f43dac3d4b275e92de12ded4d1",
+      "symbol": "MSFT/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.MSFT/USD",
+        "MSFT",
+        "MSFT/USD",
+        "MSFTUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xe1e80251e5f5184f2195008382538e847fafc36f751896889dd3d1b1f6111f09",
+      "symbol": "MSTR/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.MSTR/USD",
+        "MSTR",
+        "MSTR/USD",
+        "MSTRUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xc415de8d2eba7db216527dff4b60e8f3a5311c740dadb233e13e12547e226750",
+      "symbol": "NEAR/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.NEAR/USD",
+        "NEAR",
+        "NEAR/USD",
+        "NEARUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xb1073854ed24cbc755dc527418f52b7d271f6cc967bbf8d8129112b18860a593",
+      "symbol": "NVDA/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.NVDA/USD",
+        "NVDA",
+        "NVDA/USD",
+        "NVDAUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xd7fb6cb62dd49c8466cff6b551c28c7192123f529405e9765d9db543b43411c4",
+      "symbol": "NXPC/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.NXPC/USD",
+        "NXPC",
+        "NXPC/USD",
+        "NXPCUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xd6f83dfeaff95d596ddec26af2ee32f391c206a183b161b7980821860eeef2f5",
+      "symbol": "OKB/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.OKB/USD",
+        "OKB",
+        "OKB/USD",
+        "OKBUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xd40472610abe56d36d065a0cf889fc8f1dd9f3b7f2a478231a5fc6df07ea5ce3",
+      "symbol": "ONDO/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.ONDO/USD",
+        "ONDO",
+        "ONDO/USD",
+        "ONDOUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x385f64d993f7b77d8182ed5003d97c60aa3361f3cecfe711544d2d59165e9bdf",
+      "symbol": "OP/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.OP/USD",
+        "OP",
+        "OP/USD",
+        "OPUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x54ba7b095dfa286f556cd41d4bfefe956ebd4df3d9eec8fe0188d0727f07e344",
+      "symbol": "OXY/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.OXY/USD",
+        "OXY",
+        "OXY/USD",
+        "OXYUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x273717b49430906f4b0c230e99aa1007f83758e3199edbc887c0d06c3e332494",
+      "symbol": "PAXG/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.PAXG/USD",
+        "PAXG",
+        "PAXG/USD",
+        "PAXGUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x11a70634863ddffb71f2b11f2cff29f73f3db8f6d0b78c49f2b5f4ad36e885f0",
+      "symbol": "PLTR/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.PLTR/USD",
+        "PLTR",
+        "PLTR/USD",
+        "PLTRUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x7a01fca212788bba7c5bf8c9efd576a8a722f070d2c17596ff7bb609b8d5c3b9",
+      "symbol": "PUMP/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.PUMP/USD",
+        "PUMP",
+        "PUMP/USD",
+        "PUMPUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x773c3b11f6be58e8151966a9f5832696d8cd08884ccc43ac8965a7ebea911533",
+      "symbol": "PYPL/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.PYPL/USD",
+        "PYPL",
+        "PYPL/USD",
+        "PYPLUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x0bbf28e9a841a1cc788f6a361b17ca072d0ea3098a1e5df1c3922d06719579ff",
+      "symbol": "PYTH/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.PYTH/USD",
+        "PYTH",
+        "PYTH/USD",
+        "PYTHUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x9695e2b96ea7b3859da9ed25b7a46a920a776e2fdae19a7bcfdf2b219230452d",
+      "symbol": "QQQ/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.QQQ/USD",
+        "QQQ",
+        "QQQ/USD",
+        "QQQUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x3d4a2bd9535be6ce8059d75eadeba507b043257321aa544717c56fa19b49e35d",
+      "symbol": "RENDER/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.RENDER/USD",
+        "RENDER",
+        "RENDER/USD",
+        "RENDERUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x97c483cc4172de7ac1a3cc0814f442e4747e64008723f2705d6e9fdff3ba4d3d",
+      "symbol": "RTX/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.RTX/USD",
+        "RTX",
+        "RTX/USD",
+        "RTXUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xf490b178d0c85683b7a0f2388b40af2e6f7c90cbe0f96b31f315f08d0e5a2d6d",
+      "symbol": "S/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.S/USD",
+        "S",
+        "S/USD",
+        "SUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x8f34132a42f8bb7a47568d77a910f97174a30719e16904e9f2915d5b2c6c2d52",
+      "symbol": "SMCI/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.SMCI/USD",
+        "SMCI",
+        "SMCI/USD",
+        "SMCIUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xef0d8b6fda2ceba41da15d4095d1da392a0d2f8ed0c6c7bc0f4cfac8c280b56d",
+      "symbol": "SOL/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.SOL/USD",
+        "SOL",
+        "SOL/USD",
+        "SOLANA",
+        "SOLUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x19e09bb805456ada3979a7d1cbb4b6d63babc3a0f8e8a9509f68afa5c4c11cd5",
+      "symbol": "SPY/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.SPY/USD",
+        "SPY",
+        "SPY/USD",
+        "SPYUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x23d7315113f5b1d3ba7a83604c44b94d79f4fd69af77f804fc7f920a6dc65744",
+      "symbol": "SUI/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.SUI/USD",
+        "SUI",
+        "SUI/USD",
+        "SUIUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x67aed5a24fdad045475e7195c98a98aea119c763f272d4523f5bac93a4f33c2b",
+      "symbol": "TRX/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.TRX/USD",
+        "TRX",
+        "TRX/USD",
+        "TRXUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x16dad506d7db8da01c87581c87ca897a012a153557d4d578c3b9c9e1bc0632f1",
+      "symbol": "TSLA/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.TSLA/USD",
+        "TSLA",
+        "TSLA/USD",
+        "TSLAUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x9c196541230ba421baa2a499214564312a46bb47fb6b61ef63db2f70d3ce34c1",
+      "symbol": "US10Y",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "RATES.US10Y",
+        "US10Y"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x3112b03a41c910ed446852aacf67118cb1bec67b2cd0b9a214c58cc0eaa2ecca",
+      "symbol": "USD/CAD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "FX.USD/CAD",
+        "USD/CAD",
+        "USDCAD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xeef52e09c878ad41f6a81803e3640fe04dceea727de894edd4ea117e2e332e66",
+      "symbol": "USD/CNH",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "FX.USD/CNH",
+        "USD/CNH",
+        "USDCNH"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xef2c98c804ba503c6a707e38be4dfbb16683775f195b091252bf24693042fd52",
+      "symbol": "USD/JPY",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "FX.USD/JPY",
+        "USD/JPY",
+        "USDJPY"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xe13b1c1ffb32f34e1be9545583f01ef385fde7f42ee66049d30570dc866b77ca",
+      "symbol": "USD/MXN",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "FX.USD/MXN",
+        "MXN",
+        "USD/MXN",
+        "USDMXN"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xd6835ad1f773de4a378115eb6824bd0c0e42d84d1c84d9750e853fb6b6c7794a",
+      "symbol": "WLD/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.WLD/USD",
+        "WLD",
+        "WLD/USD",
+        "WLDUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xd41369178d64f41d51ca95465c144a2c74d2fff30be69164835911943fa64c3e",
+      "symbol": "WLFI/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.WLFI/USD",
+        "WLFI",
+        "WLFI/USD",
+        "WLFIUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xeca3fb7e6be5be55a01678ee00f6405b9e4986e32d539ccd2a06a57e0c615880",
+      "symbol": "WTI1M",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "COMMODITIES.WTI1M",
+        "WTI1M"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xf2fb02c32b055c805e7238d628e5e9dadef274376114eb1f012337cabe93871e",
+      "symbol": "XAG/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "METAL.XAG/USD",
+        "XAG",
+        "XAG/USD",
+        "XAGUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x765d2ba906dbc32ca17cc11f5310a89e9ee1f6420508c63861f2f8ba4ee34bb2",
+      "symbol": "XAU/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "METAL.XAU/USD",
+        "XAU",
+        "XAU/USD",
+        "XAUUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x8bf649e08e5a86129c57990556c8eec30e296069b524f4639549282bc5c07bb4",
+      "symbol": "XLE/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.XLE/USD",
+        "XLE",
+        "XLE/USD",
+        "XLEUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xb7a8eba68a997cd0210c2e1e4ee811ad2d174b3611c22d9ebf16f4cb7e9ba850",
+      "symbol": "XLM/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.XLM/USD",
+        "XLM",
+        "XLM/USD",
+        "XLMUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x46b8cc9347f04391764a0361e0b17c3ba394b001e7c304f7650f6376e37c321d",
+      "symbol": "XMR/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.XMR/USD",
+        "XMR",
+        "XMR/USD",
+        "XMRUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x4a1a12070192e8db9a89ac235bb032342a390dde39389b4ee1ba8e41e7eae5d8",
+      "symbol": "XOM/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "EQUITY.US.XOM/USD",
+        "XOM",
+        "XOM/USD",
+        "XOMUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xec5d399846a9209f3fe5881d70aae9268c94339ff9817e8d18ff19fa05eea1c8",
+      "symbol": "XRP/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.XRP/USD",
+        "XRP",
+        "XRP/USD",
+        "XRPUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xbe9b59d178f0d6a97ab4c343bff2aa69caa1eaae3e9048a65788c529b125bb24",
+      "symbol": "ZEC/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.ZEC/USD",
+        "ZEC",
+        "ZEC/USD",
+        "ZECUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0xcc03dc09298fb447e0bf9afdb760d5b24340fd2167fd33d8967dd8f9a141a2e8",
+      "symbol": "ZK/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.ZK/USD",
+        "ZK",
+        "ZK/USD",
+        "ZKUSD"
+      ]
+    },
+    {
+      "provider": "pyth",
+      "feed_id": "0x3bd860bea28bf982fa06bcf358118064bb114086cc03993bd76197eaab0b8018",
+      "symbol": "ZRO/USD",
+      "decimals": 8,
+      "expected_update_ms": 1000,
+      "aliases": [
+        "CRYPTO.ZRO/USD",
+        "ZRO",
+        "ZRO/USD",
+        "ZROUSD"
+      ]
+    }
+  ]
+}

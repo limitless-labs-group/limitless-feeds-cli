@@ -749,6 +749,9 @@ fn print_health_reports_table(reports: &[HealthReport]) {
 fn explain_resolution(resolution: &MarketResolution) -> String {
     match resolution.confidence {
         MatchConfidence::ExactOverride => "matched via catalog/overrides.json".to_string(),
+        MatchConfidence::OracleMetadata => {
+            "resolved from the market's priceOracleMetadata (authoritative chartSource)".to_string()
+        }
         MatchConfidence::SymbolMatch => "matched via normalized market symbol/asset".to_string(),
         MatchConfidence::HeuristicMatch => {
             "matched heuristically from market slug/title ticker token".to_string()

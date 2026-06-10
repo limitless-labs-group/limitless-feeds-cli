@@ -34,6 +34,20 @@ pub fn resolve_market(catalog: &Catalog, market: &Market) -> MarketResolution {
         );
     }
 
+    // The Limitless API now returns authoritative oracle wiring inline on each
+    // market (`priceOracleMetadata`: chartSource + pyth/chainlink feed id).
+    // Prefer it over static-catalog symbol matching: it is exact, never stales,
+    // and corrects provider mismatches the hand catalog can carry. Falls back to
+    // the catalog when the metadata is absent or lacks a usable feed id.
+    if let Some(feed) = oracle_metadata_feed(market) {
+        return resolution_with_feed(
+            market,
+            &feed,
+            MatchConfidence::OracleMetadata,
+            Some("resolved from market priceOracleMetadata (authoritative)".to_string()),
+        );
+    }
+
     let preferred_provider = market.resolution_source.preferred_provider();
     if let Some(feed) = symbol_match(catalog, market, preferred_provider.as_ref()) {
         return resolution_with_feed(market, feed, MatchConfidence::SymbolMatch, None);
@@ -128,6 +142,50 @@ pub fn suggested_override_snippet(market: &Market) -> String {
         "{{\"slug\":\"{}\",\"provider\":\"{}\",\"feed_id\":\"<feed-id>\"}}",
         market.slug, provider
     )
+}
+
+/// Build a feed straight from the market's inline `priceOracleMetadata`.
+/// Returns `None` (so resolution falls back to the catalog) when the metadata
+/// is missing or its provider has no usable feed id in the payload.
+fn oracle_metadata_feed(market: &Market) -> Option<FeedEntry> {
+    let md = market.raw.get("priceOracleMetadata")?;
+    if md.is_null() {
+        return None;
+    }
+
+    let str_field = |key: &str| {
+        md.get(key)
+            .and_then(|v| v.as_str())
+            .map(str::trim)
+            .filter(|s| !s.is_empty())
+            .map(str::to_string)
+    };
+
+    let provider = Provider::from_str_lossy(&str_field("chartSource")?)?;
+    let feed_id = match provider {
+        Provider::Pyth => str_field("pythAddress"),
+        Provider::ChainlinkDs => {
+            str_field("chainlinkFeedId").or_else(|| str_field("chainlinkFeedAddress"))
+        }
+        // The metadata carries no binance symbol; defer to the catalog.
+        Provider::Binance => None,
+    }?;
+
+    let symbol = str_field("symbol")
+        .or_else(|| str_field("ticker"))
+        .or_else(|| market.asset.clone())
+        .unwrap_or_else(|| market.slug.clone());
+
+    Some(FeedEntry {
+        provider,
+        feed_id,
+        symbol,
+        decimals: 0,
+        expected_update_ms: None,
+        notes: Some("from market priceOracleMetadata".to_string()),
+        aliases: Vec::new(),
+        binance_symbol: None,
+    })
 }
 
 fn resolution_with_feed(

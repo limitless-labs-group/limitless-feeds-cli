@@ -59,6 +59,43 @@ fn unresolved_when_required_feed_missing() {
 }
 
 #[test]
+fn resolves_from_oracle_metadata_when_present() {
+    let catalog = Catalog::load_embedded().expect("catalog should load");
+    // A market the static catalog has no entry for, but which the API wires via
+    // inline priceOracleMetadata. It must resolve authoritatively from that.
+    let mut m = market("amd-1d", ResolutionSource::None, Some("EQUITY.US.AMD"), None);
+    m.raw = serde_json::json!({
+        "priceOracleMetadata": {
+            "chartSource": "pyth",
+            "pythAddress": "0xabc123",
+            "symbol": "Equity.US.AMD/USD",
+            "ticker": "AMD"
+        }
+    });
+
+    let resolution = resolve_market(&catalog, &m);
+
+    assert_eq!(resolution.confidence, MatchConfidence::OracleMetadata);
+    let feed = resolution.feed.expect("expected resolved feed");
+    assert_eq!(feed.provider.to_string(), "pyth");
+    assert_eq!(feed.feed_id, "0xabc123");
+}
+
+#[test]
+fn oracle_metadata_falls_back_to_catalog_without_usable_feed_id() {
+    let catalog = Catalog::load_embedded().expect("catalog should load");
+    // chartSource the metadata cannot supply a feed id for (binance): resolution
+    // must fall through to the catalog symbol match rather than misresolve.
+    let mut m = market("btc-1h", ResolutionSource::Binance, Some("BTC"), Some("BTC/USD"));
+    m.raw = serde_json::json!({ "priceOracleMetadata": { "chartSource": "binance" } });
+
+    let resolution = resolve_market(&catalog, &m);
+
+    assert_eq!(resolution.confidence, MatchConfidence::SymbolMatch);
+    assert_eq!(resolution.feed.expect("feed").feed_id, "BTCUSDT");
+}
+
+#[test]
 fn resolve_check_exit_codes_follow_spec() {
     let catalog = Catalog::load_embedded().expect("catalog should load");
     let markets = vec![

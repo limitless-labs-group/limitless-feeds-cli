@@ -4,12 +4,6 @@ CLI for Limitless pricing markets (crypto and financial). Browse active markets,
 
 ## Install
 
-### Homebrew
-
-```bash
-brew install limitless-labs-group/limitless-cli/limitless-feeds
-```
-
 ### From source
 
 ```bash
@@ -19,7 +13,8 @@ cargo build --release
 cp target/release/limitless-feeds ~/.cargo/bin/
 ```
 
-Requires Rust 1.75+. Install Rust via [rustup.rs](https://rustup.rs) if needed.
+Requires Rust 1.75+. Install Rust via [rustup.rs](https://rustup.rs) if needed. The
+binary is named `limitless-feeds`.
 
 ## Quick start
 
@@ -121,9 +116,10 @@ See [`config.example.json`](config.example.json) for a template.
 Markets are resolved to feeds in this order:
 
 1. **Override** — manual mapping in `catalog/overrides.json`
-2. **Symbol match** — exact symbol/asset match against `catalog/feeds.json`
-3. **Heuristic** — slug/title-based fuzzy match
-4. **Unresolved** — no feed found
+2. **Oracle metadata** — authoritative `priceOracleMetadata` (chartSource + feed id) returned inline by the Limitless API per market. Exact, never stales, and covers new assets without a catalog edit.
+3. **Symbol match** — exact symbol/asset match against `catalog/feeds.json` (fallback for markets without inline metadata)
+4. **Heuristic** — slug/title-based fuzzy match
+5. **Unresolved** — no feed found
 
 ## Catalog
 

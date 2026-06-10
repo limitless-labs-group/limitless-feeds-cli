@@ -169,6 +169,7 @@ pub struct ResolvedFeed {
 #[serde(rename_all = "snake_case")]
 pub enum MatchConfidence {
     ExactOverride,
+    OracleMetadata,
     SymbolMatch,
     HeuristicMatch,
     Unresolved,
@@ -178,6 +179,7 @@ impl std::fmt::Display for MatchConfidence {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         match self {
             Self::ExactOverride => write!(f, "exact_override"),
+            Self::OracleMetadata => write!(f, "oracle_metadata"),
             Self::SymbolMatch => write!(f, "symbol_match"),
             Self::HeuristicMatch => write!(f, "heuristic_match"),
             Self::Unresolved => write!(f, "unresolved"),
